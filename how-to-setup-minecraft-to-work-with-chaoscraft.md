@@ -10,23 +10,18 @@ Before we begin, make sure how you have latest ChaosCraft JAR file downloaded. D
    
 
    ![](images/CCAuth.png)
-
-
-   Enter your ChaosNet account's Username and Password and press "Login". 
-
+   
+      Enter your ChaosNet account's Username and Password and press "Login".
    ![](images/CCAuthSuccess.png)
 
    If your password and username are correct, you should be displayed the "Auth Success" message shown above.
 
 
 2. Hit "O" on your keyboard to bring up the settings screen:
-   
+   ![](images/CCSettings.png)
 
-   
-![](images/CCSettings.png)
-   
 
-   
+
 3. Click the "Training Room Button". Enter your username and the name of the training room you want to use:
    
 
@@ -34,7 +29,6 @@ Before we begin, make sure how you have latest ChaosCraft JAR file downloaded. D
 
    Leave "Env" as "pre-alpha". (Note: If you created your training room with the version as "dev", enter "dev" in this field instead)
    
-
 4.  Now for the bots to spawn in to the world, we need to place spawn blocks. Open up the creative menu by pressing "E", search "chaoscraft" in the menu and select the pink color block "chaoscraft.spawn_block" shown below:
 
    ![](images/SpawnBlock.png)

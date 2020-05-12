@@ -6,8 +6,8 @@ ChaosCraft is a Minecraft mod that let's you train your own AI to play Minecraft
 
 ## Get Started:
 
-- [How to create a training room](how-to-create-a-training-room)
-- [How to setup Minecraft for ChaosCraft](how-to-setup-minecraft-for-chaoscraft)
+- [How to create a training room](How-to-create-a-training-room)
+- [How to setup Minecraft for ChaosCraft](How-to-setup-minecraft-for-chaoscraft)
 
 ---
 

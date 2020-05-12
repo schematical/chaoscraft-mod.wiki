@@ -29,10 +29,8 @@ Before we begin, make sure how you have latest ChaosCraft JAR file downloaded. D
 
    Leave "Env" as "pre-alpha". (Note: If you created your training room with the version as "dev", enter "dev" in this field instead)
    
-4.  Now for the bots to spawn in to the world, we need to place spawn blocks. Open up the creative menu by pressing "E", search "chaoscraft" in the menu and select the pink color block "chaoscraft.spawn_block" shown below:
-   
-   ![](images/SpawnBlock.png)
-   
+4.  Now for the bots to spawn in to the world, we need to place spawn blocks. Open up the creative menu by pressing "E", search "chaoscraft" in the menu and select the pink color block "chaoscraft.spawn_block" shown below:![](images/SpawnBlock.png)
+
 
 
    Place a few of these in the world.

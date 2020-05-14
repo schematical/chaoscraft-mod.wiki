@@ -20,12 +20,11 @@ Now we're ready to get started!
 
    Click on the "Training Rooms" Button (highlighted in the red box) on the left.
    
-
 2. Now click on the "Create New" Button shown below:
    
 
    ![](images/CreateTrainingRoom.png)
-   	
+   
 3. Enter the name of your training room in the highlighted box:
    
 
@@ -48,13 +47,11 @@ Now we're ready to get started!
 
    ![](images/TrainingRoomNewRule.png)
    
-
 7. Let's the enter the name of our fitness rule. Let's say we want our bots to learn to gather wood, so let's call our fitness rule "gatherwood"
    
 
    ![](images/TrainingRoomFitnessRuleName.png)
    
-
 8. Now let's the "Score Effect" value. "Score Effect" determines how much points the bots would score every time they perform a desired action defined in our fitness. Here we set the value to "10", meaning each time a bot gather a block of wood it gets rewarded 10 points. ![](images/TrainingRoomFitnessScoreEffect.png)
 
 
@@ -63,7 +60,6 @@ Now we're ready to get started!
 
    ![](images/TrainingRoomFitnessLifeEffect.png)
    
-
 10. Let's take a look at "Max Occurrences". This let's us set how many times a bot can score of this fitness rule. Let's say we se this value to "5", which means that the bot can score a maximum of 5 times from gathering wood blocks, anymore than that they won't score any more points. **But** we'll set our value to to "-1" which means the bot can score points as much as it can without limit from this fitness rule.
     
 
@@ -93,7 +89,7 @@ Now we're ready to get started!
 
 And that's it! Our training room is now setup!
 
-Click [here]() for instructions on how to setup Minecraft to work with ChaosCraft. 
+Click [here](How-to-setup-Minecraft-to-work-with-ChaosCraft) for instructions on how to setup Minecraft to work with ChaosCraft. 
 
 ---
 

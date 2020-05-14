@@ -43,7 +43,7 @@ Now we're ready to get started!
 	
 	What `Roles` allow us to do is to create specialized groups amongst our organisms, for example: Hiders and Seekers, Hunters Vs. Gatherers, etc.,
 	
-6. After hitting the save, it should take use to the "fitness rules" page. What a "fitness rule" is a condition that we can specify to evaluate the perform of our bots. Click the "New Rule" Button.
+6. After hitting the save, it should take use to the "fitness rules" page. What a "fitness rule" is a condition that we can specify to evaluate the performance of our bots. Click the "New Rule" Button.
    
 
    ![](images/TrainingRoomNewRule.png)

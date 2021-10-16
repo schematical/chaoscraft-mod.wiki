@@ -2,7 +2,7 @@
 
 ---
 
-Before we begin, make sure how you have latest ChaosCraft JAR file downloaded. Download the Latest JAR from: [Releases](https://github.com/schematical/chaoscraft-mod/releases) or from the #chaoscraft-releases from our [Discord Server](https://discord.gg/Bqzy9ua). Since ChaosCraft is a Minecraft Forge mod, Latest version of Forge needs to be installed. Place the JAR in the "mods" folder similar to any other mod.
+Before we begin, make sure how you have latest ChaosCraft JAR file downloaded. Download the Latest JAR from: [Releases](https://github.com/schematical/chaoscraft-mod/releases) or from the #chaoscraft-releases from our [Discord Server](https://discord.gg/Bqzy9ua). Since ChaosCraft is a Minecraft Forge mod, 1.15.x version of Forge needs to be installed. Place the JAR in the "mods" folder similar to any other mod.
 
 ---
 
